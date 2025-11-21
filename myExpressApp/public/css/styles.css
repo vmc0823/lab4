@@ -1,0 +1,27 @@
+body {
+    background-color: #CBE2F6;
+    text-align: center;
+}
+
+.planet-image {
+    max-width: 500px;  
+    height: auto;
+    display: block;
+    margin: 1.5rem auto;
+    text-rendering: geometricPrecision;
+}
+
+nav a {
+    margin: 0 10px;    
+    text-decoration: underline;
+    text-decoration-style: wavy;
+    text-decoration-thickness: 1pt;
+    text-underline-offset: 3px;
+    font-size: 1.15em;
+}
+
+.planet-details {
+    text-align: center;      
+    margin: 1rem auto;     
+    padding-left: 0;    
+}

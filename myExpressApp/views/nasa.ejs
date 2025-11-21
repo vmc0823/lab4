@@ -1,0 +1,24 @@
+<%- include('partials/head.ejs') %>
+<h1>NASA Picture of the Day</h1>
+<%- include('partials/navigation.ejs') %>
+
+<h2><%= apod.title %></h2>
+<p><em><%= apod.date %></em></p>
+
+<% if (apod.media_type === 'image') { %>
+  <img src="<%= apod.url %>" alt="<%= apod.title %>" style="max-width:80%; height:auto;">
+<% } else { %>
+  <iframe 
+    src="<%= apod.url %>" 
+    width="560" 
+    height="315" 
+    frameborder="0" 
+    allowfullscreen>
+  </iframe>
+<% } %>
+
+<p><%= apod.explanation %></p>
+
+<%- include('partials/footer.ejs') %>
+</body>
+</html>

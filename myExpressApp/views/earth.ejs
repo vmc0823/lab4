@@ -1,0 +1,22 @@
+    <%- include('partials/head.ejs') %>
+    <h1>The Solar System</h1>
+    <%- include('partials/navigation.ejs') %> 
+    <h2>Planet Earth</h2>
+    <img class="planet-image" src="<%=   planetEarth.image  %>">
+    <%=   planetEarth.description  %>
+    <ul class="planet-details">
+        <li><strong>Radius:</strong> <%= planetEarth.radius %> miles</li>
+        <li><strong>Year Length:</strong> <%= planetEarth.yearLength %></li>
+        <li><strong>Distance from Sun:</strong> <%= planetEarth.distanceFromSun %></li>
+        <li><strong>Number of moons:</strong> <%= planetEarth.moons %></li>
+        </ul>
+
+    <p>
+        <a href="<%= planetEarth.websiteLink %>" target="_blank" rel="noopener noreferrer">
+            Learn more about Earth on NASA
+        </a>
+        </p>
+
+    <%- include('partials/footer.ejs') %>
+</body>
+</html>
